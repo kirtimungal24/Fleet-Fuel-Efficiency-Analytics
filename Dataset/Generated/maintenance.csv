@@ -1,0 +1,1201 @@
+maintenance_id,ship_id,maintenance_type,maintenance_date,maintenance_cost,status
+1,4,Cooling System Service,2026-07-06,118363.97,In Progress
+2,5,Electrical Maintenance,2025-02-25,144441.68,Completed
+3,8,Propeller Repair,2024-11-13,11251.25,Scheduled
+4,5,Engine Service,2024-09-01,13750.1,Scheduled
+5,2,Engine Service,2025-02-13,51846.34,Scheduled
+6,20,Navigation System Check,2025-10-01,76980.81,In Progress
+7,1,Electrical Maintenance,2025-04-19,24712.49,In Progress
+8,17,Engine Service,2025-04-11,10389.69,In Progress
+9,16,Cooling System Service,2024-09-18,56303.61,Scheduled
+10,17,Electrical Maintenance,2024-09-04,65667.92,Scheduled
+11,2,Navigation System Check,2024-11-27,36091.45,In Progress
+12,3,Electrical Maintenance,2026-01-13,85787.2,In Progress
+13,6,Engine Service,2026-03-02,47182.05,Scheduled
+14,8,Electrical Maintenance,2025-07-03,147917.59,Completed
+15,17,Cooling System Service,2025-01-27,146180.98,Completed
+16,9,Hull Inspection,2025-07-13,88891.77,Completed
+17,20,Engine Service,2025-01-25,92401.92,Completed
+18,1,Engine Service,2026-02-23,54486.93,In Progress
+19,13,Hull Inspection,2026-05-22,62681.58,Completed
+20,16,Engine Service,2025-06-19,96711.26,In Progress
+21,10,Electrical Maintenance,2025-11-28,46385.38,Scheduled
+22,15,Navigation System Check,2026-06-28,80898.17,In Progress
+23,17,Navigation System Check,2024-10-28,29908.63,Completed
+24,6,Electrical Maintenance,2026-07-10,38119.76,Completed
+25,11,Hull Inspection,2024-10-15,27138.04,Completed
+26,6,Hull Inspection,2025-09-25,88360.04,In Progress
+27,6,Propeller Repair,2025-07-25,42108.72,Completed
+28,10,Navigation System Check,2024-08-10,102261.16,In Progress
+29,8,Navigation System Check,2025-04-19,104170.59,Scheduled
+30,16,Propeller Repair,2026-05-09,47287.95,In Progress
+31,3,Navigation System Check,2025-02-18,82865.74,Scheduled
+32,12,Navigation System Check,2025-05-18,43898.5,In Progress
+33,2,Engine Service,2025-05-24,73955.03,In Progress
+34,19,Hull Inspection,2026-05-07,111784.61,Scheduled
+35,14,Hull Inspection,2025-11-04,62968.57,In Progress
+36,17,Hull Inspection,2026-06-23,74315.93,Scheduled
+37,12,Cooling System Service,2025-12-21,99187.28,In Progress
+38,1,Propeller Repair,2024-10-19,125578.99,Scheduled
+39,18,Hull Inspection,2025-06-18,83251.06,Scheduled
+40,2,Engine Service,2025-04-21,131803.02,Scheduled
+41,15,Engine Service,2025-08-13,94475.51,Completed
+42,7,Engine Service,2026-04-28,69351.1,Completed
+43,4,Cooling System Service,2025-11-08,132427.98,Completed
+44,12,Navigation System Check,2025-03-11,107458.93,Completed
+45,10,Hull Inspection,2025-04-27,35374.28,Completed
+46,12,Cooling System Service,2024-09-13,65989.29,Scheduled
+47,9,Engine Service,2025-12-22,21752.11,Completed
+48,10,Electrical Maintenance,2025-05-27,9494.17,In Progress
+49,7,Hull Inspection,2025-08-07,52396.99,Completed
+50,14,Hull Inspection,2025-06-25,148001.52,Scheduled
+51,2,Cooling System Service,2025-01-31,87221.8,Completed
+52,13,Cooling System Service,2026-05-23,45067.5,Scheduled
+53,13,Hull Inspection,2026-05-22,38509.9,Scheduled
+54,4,Propeller Repair,2025-12-23,12610.31,In Progress
+55,5,Hull Inspection,2024-08-13,20283.55,Completed
+56,16,Engine Service,2025-11-05,105209.18,Completed
+57,20,Navigation System Check,2025-11-23,47789.97,Scheduled
+58,9,Engine Service,2024-08-24,53495.12,Completed
+59,20,Cooling System Service,2026-02-06,97341.75,Scheduled
+60,1,Navigation System Check,2026-03-17,15672.4,In Progress
+61,1,Engine Service,2025-01-17,127018.24,Scheduled
+62,14,Electrical Maintenance,2026-01-05,120699.1,Completed
+63,12,Hull Inspection,2026-04-09,121372.52,Completed
+64,12,Navigation System Check,2025-09-19,58516.64,Scheduled
+65,14,Hull Inspection,2024-07-17,57419.12,Scheduled
+66,4,Hull Inspection,2024-11-08,99563.22,Completed
+67,5,Cooling System Service,2026-05-04,31929.37,In Progress
+68,13,Electrical Maintenance,2024-09-30,149165.9,Completed
+69,13,Electrical Maintenance,2025-02-21,52347.34,Scheduled
+70,1,Hull Inspection,2025-04-28,47753.65,Completed
+71,7,Propeller Repair,2024-11-10,133125.01,Scheduled
+72,15,Propeller Repair,2025-09-26,16767.23,Scheduled
+73,19,Engine Service,2025-05-17,58245.22,Completed
+74,16,Propeller Repair,2026-05-05,32788.23,Completed
+75,16,Cooling System Service,2024-09-05,95486.5,In Progress
+76,16,Cooling System Service,2024-12-31,119895.09,Scheduled
+77,6,Electrical Maintenance,2025-05-08,147829.22,Scheduled
+78,17,Electrical Maintenance,2026-05-20,141862.32,In Progress
+79,20,Cooling System Service,2025-07-05,136966.71,In Progress
+80,20,Cooling System Service,2025-12-12,21725.18,In Progress
+81,18,Hull Inspection,2024-09-21,19301.89,Completed
+82,11,Engine Service,2025-04-08,18574.36,Scheduled
+83,6,Cooling System Service,2025-07-07,43148.68,Completed
+84,10,Cooling System Service,2025-07-09,121865.1,Scheduled
+85,12,Propeller Repair,2025-11-22,145092.19,Scheduled
+86,7,Engine Service,2025-08-30,137719.49,Completed
+87,15,Engine Service,2026-06-10,138847.92,Scheduled
+88,9,Engine Service,2026-04-07,88137.83,Completed
+89,14,Electrical Maintenance,2025-07-07,91581.13,Scheduled
+90,11,Cooling System Service,2024-10-03,12758.19,Scheduled
+91,16,Cooling System Service,2024-09-15,123086.62,Completed
+92,9,Engine Service,2024-11-28,134453.23,In Progress
+93,3,Electrical Maintenance,2026-01-30,63480.96,Completed
+94,15,Engine Service,2024-10-03,61108.11,Completed
+95,2,Engine Service,2026-06-23,20011.67,Completed
+96,15,Hull Inspection,2026-06-27,82177.38,Completed
+97,17,Cooling System Service,2025-05-15,125096.4,Completed
+98,15,Hull Inspection,2026-02-27,9293.95,Completed
+99,11,Electrical Maintenance,2025-06-12,90134.04,Scheduled
+100,14,Propeller Repair,2024-12-12,6771.23,Completed
+101,19,Engine Service,2025-05-18,101527.06,In Progress
+102,11,Propeller Repair,2025-03-23,129089.24,Scheduled
+103,2,Cooling System Service,2024-08-30,134679.77,Scheduled
+104,18,Hull Inspection,2025-03-14,128511.06,Completed
+105,4,Electrical Maintenance,2025-04-02,131160.09,Completed
+106,9,Cooling System Service,2025-10-23,30016.55,In Progress
+107,3,Engine Service,2025-07-23,41754.44,Scheduled
+108,11,Propeller Repair,2024-12-23,100537.34,Scheduled
+109,5,Propeller Repair,2026-01-07,136888.19,In Progress
+110,5,Hull Inspection,2026-02-06,38179.56,Completed
+111,14,Propeller Repair,2025-07-15,23312.92,Completed
+112,3,Electrical Maintenance,2024-10-07,138481.97,Scheduled
+113,13,Engine Service,2025-02-12,37525.8,In Progress
+114,12,Engine Service,2025-06-29,96047.46,Scheduled
+115,20,Hull Inspection,2024-08-09,39519.56,In Progress
+116,14,Electrical Maintenance,2025-09-07,51197.31,Completed
+117,16,Propeller Repair,2024-11-08,66579.77,Scheduled
+118,7,Hull Inspection,2025-07-11,19289.68,Scheduled
+119,9,Navigation System Check,2024-11-01,119914.03,Completed
+120,14,Engine Service,2025-11-20,117973.58,In Progress
+121,10,Engine Service,2024-12-23,18938.63,Completed
+122,16,Cooling System Service,2025-03-16,20112.74,Completed
+123,10,Cooling System Service,2025-09-25,66667.33,Completed
+124,4,Cooling System Service,2024-08-04,6722.86,Scheduled
+125,18,Navigation System Check,2025-10-20,127935.31,Completed
+126,16,Navigation System Check,2026-03-04,67094.13,In Progress
+127,11,Electrical Maintenance,2025-05-02,113415.32,Completed
+128,4,Navigation System Check,2024-08-28,121105.59,In Progress
+129,8,Engine Service,2026-07-08,44771.97,In Progress
+130,11,Cooling System Service,2026-03-31,129506.58,Scheduled
+131,10,Electrical Maintenance,2025-04-17,49434.06,Scheduled
+132,8,Hull Inspection,2026-03-16,43782.38,Completed
+133,12,Cooling System Service,2025-06-10,125318.14,In Progress
+134,16,Hull Inspection,2025-07-13,67642.77,In Progress
+135,16,Engine Service,2024-12-23,18597.99,Scheduled
+136,17,Propeller Repair,2024-08-22,27654.32,Scheduled
+137,8,Engine Service,2024-12-22,101535.34,In Progress
+138,16,Propeller Repair,2026-05-16,12073.31,Completed
+139,19,Hull Inspection,2024-07-28,73696.4,Completed
+140,4,Navigation System Check,2026-02-20,52483.72,Scheduled
+141,18,Navigation System Check,2025-12-24,105997.04,Scheduled
+142,1,Cooling System Service,2025-06-04,94922.25,Completed
+143,19,Engine Service,2025-02-05,52494.8,In Progress
+144,12,Engine Service,2025-01-22,91849.64,Scheduled
+145,19,Hull Inspection,2025-11-16,77817.58,In Progress
+146,9,Electrical Maintenance,2024-11-24,110838.61,Scheduled
+147,13,Navigation System Check,2024-09-13,12195.96,Completed
+148,20,Navigation System Check,2024-10-29,97090.37,Completed
+149,10,Engine Service,2024-09-02,66773.01,In Progress
+150,4,Engine Service,2025-02-08,91539.92,Scheduled
+151,2,Cooling System Service,2025-05-21,109553.66,In Progress
+152,13,Hull Inspection,2024-09-12,112252.66,In Progress
+153,20,Engine Service,2025-02-27,79025.76,In Progress
+154,2,Electrical Maintenance,2026-05-20,77833.84,Completed
+155,3,Engine Service,2026-01-15,26763.49,In Progress
+156,4,Electrical Maintenance,2025-06-26,140799.91,Scheduled
+157,20,Hull Inspection,2026-05-18,132338.56,Completed
+158,6,Hull Inspection,2025-06-02,40005.43,Completed
+159,6,Propeller Repair,2025-08-22,61575.3,Scheduled
+160,5,Propeller Repair,2024-12-24,5334.83,In Progress
+161,7,Navigation System Check,2025-12-13,128440.33,Scheduled
+162,4,Electrical Maintenance,2026-06-04,30355.16,Scheduled
+163,4,Propeller Repair,2025-01-28,18329.7,Scheduled
+164,6,Electrical Maintenance,2024-11-30,99642.94,Scheduled
+165,7,Hull Inspection,2026-04-17,34224.77,In Progress
+166,16,Hull Inspection,2024-08-21,106432.96,Scheduled
+167,6,Engine Service,2024-09-20,103053.94,Scheduled
+168,5,Engine Service,2026-06-06,93334.22,Completed
+169,2,Electrical Maintenance,2026-06-11,91118.2,Scheduled
+170,9,Engine Service,2025-06-08,58594.31,In Progress
+171,15,Engine Service,2025-04-02,94553.96,In Progress
+172,10,Hull Inspection,2026-02-16,54645.02,In Progress
+173,11,Navigation System Check,2025-02-26,24711.53,Scheduled
+174,8,Cooling System Service,2024-11-15,121976.59,Completed
+175,19,Propeller Repair,2024-12-12,57039.63,In Progress
+176,18,Electrical Maintenance,2025-04-08,76683.69,In Progress
+177,20,Hull Inspection,2025-06-01,62330.27,In Progress
+178,6,Electrical Maintenance,2025-07-20,35574.05,In Progress
+179,12,Electrical Maintenance,2025-07-15,26599.51,In Progress
+180,4,Electrical Maintenance,2025-08-30,144329.69,Completed
+181,5,Navigation System Check,2025-12-28,26545.28,Completed
+182,11,Engine Service,2026-03-11,19786.73,In Progress
+183,3,Hull Inspection,2024-11-12,100062.4,Completed
+184,4,Engine Service,2026-01-03,73936.48,Completed
+185,12,Cooling System Service,2025-06-15,11430.94,Scheduled
+186,13,Navigation System Check,2025-04-12,45443.31,In Progress
+187,10,Cooling System Service,2026-06-19,111096.52,Completed
+188,6,Hull Inspection,2025-12-31,25217.92,In Progress
+189,5,Hull Inspection,2025-09-26,38081.35,Completed
+190,2,Navigation System Check,2025-05-09,75193.9,Completed
+191,17,Propeller Repair,2026-04-11,133540.25,Scheduled
+192,2,Cooling System Service,2024-07-18,88450.55,Completed
+193,19,Engine Service,2025-09-19,41040.01,Completed
+194,17,Propeller Repair,2026-03-11,86469.26,Scheduled
+195,17,Hull Inspection,2026-06-05,74560.12,Completed
+196,4,Hull Inspection,2025-10-17,142729.98,Completed
+197,14,Cooling System Service,2024-12-12,85314.5,Completed
+198,13,Cooling System Service,2024-09-09,12842.29,Completed
+199,20,Navigation System Check,2026-01-23,35325.33,Completed
+200,12,Engine Service,2025-12-11,95566.28,Completed
+201,15,Navigation System Check,2025-10-03,48731.44,In Progress
+202,20,Navigation System Check,2025-11-01,86071.23,Completed
+203,18,Engine Service,2024-10-31,33614.64,In Progress
+204,9,Cooling System Service,2025-03-19,68462.29,In Progress
+205,8,Navigation System Check,2025-12-08,22878.67,Completed
+206,7,Electrical Maintenance,2026-04-11,13874.01,Scheduled
+207,19,Propeller Repair,2026-07-10,62374.84,Scheduled
+208,12,Propeller Repair,2026-02-01,49745.03,Scheduled
+209,16,Engine Service,2026-02-07,7249.66,Completed
+210,12,Propeller Repair,2026-04-12,99251.71,In Progress
+211,17,Hull Inspection,2026-02-03,128838.15,Scheduled
+212,18,Cooling System Service,2026-01-31,19662.07,Completed
+213,17,Engine Service,2025-03-13,101823.68,Completed
+214,19,Cooling System Service,2024-07-22,113174.61,In Progress
+215,11,Engine Service,2024-11-04,121865.95,Completed
+216,18,Propeller Repair,2026-06-07,76362.44,In Progress
+217,18,Hull Inspection,2025-07-02,144421.67,In Progress
+218,16,Cooling System Service,2026-07-06,56345.47,Scheduled
+219,3,Propeller Repair,2024-11-02,66794.45,Scheduled
+220,4,Propeller Repair,2025-08-02,133216.52,Completed
+221,7,Cooling System Service,2026-05-13,9831.51,Completed
+222,13,Electrical Maintenance,2025-03-13,65333.45,Scheduled
+223,2,Cooling System Service,2024-10-07,134074.19,In Progress
+224,13,Hull Inspection,2026-03-18,116004.84,Completed
+225,3,Engine Service,2025-12-16,88095.26,Completed
+226,14,Cooling System Service,2025-05-22,18528.34,Completed
+227,19,Propeller Repair,2025-01-31,53859.11,Completed
+228,1,Navigation System Check,2025-08-19,40510.92,Completed
+229,4,Hull Inspection,2026-01-23,42066.88,Completed
+230,8,Electrical Maintenance,2024-07-13,76469.71,Completed
+231,15,Engine Service,2025-06-25,117223.77,Completed
+232,16,Navigation System Check,2026-04-18,96498.56,Completed
+233,1,Electrical Maintenance,2026-05-07,19140.78,In Progress
+234,19,Hull Inspection,2024-10-16,132472.26,Completed
+235,10,Propeller Repair,2025-11-15,80017.17,Completed
+236,16,Hull Inspection,2025-06-25,121935.39,Scheduled
+237,6,Propeller Repair,2025-11-19,70071.05,In Progress
+238,10,Hull Inspection,2025-10-03,48290.36,In Progress
+239,9,Electrical Maintenance,2024-09-24,40355.99,Scheduled
+240,11,Engine Service,2024-08-08,116326.8,Scheduled
+241,5,Navigation System Check,2024-12-27,100782.69,Completed
+242,11,Cooling System Service,2026-02-10,134210.54,Scheduled
+243,15,Navigation System Check,2024-12-03,97181.68,Completed
+244,1,Electrical Maintenance,2025-06-02,148058.7,In Progress
+245,2,Navigation System Check,2026-01-02,55109.63,In Progress
+246,20,Engine Service,2025-09-08,127830.38,Scheduled
+247,11,Engine Service,2026-03-04,138457.01,In Progress
+248,4,Navigation System Check,2024-11-17,92651.12,Scheduled
+249,18,Cooling System Service,2025-10-20,43142.8,Scheduled
+250,14,Propeller Repair,2025-04-30,142961.98,Scheduled
+251,18,Engine Service,2024-12-25,124533.89,Scheduled
+252,9,Propeller Repair,2025-04-07,149427.72,Completed
+253,11,Propeller Repair,2024-12-20,13052.12,In Progress
+254,12,Engine Service,2024-12-06,146193.02,Scheduled
+255,11,Electrical Maintenance,2025-12-20,75230.08,Scheduled
+256,1,Navigation System Check,2025-10-02,119124.26,Completed
+257,4,Cooling System Service,2024-07-22,62065.98,Scheduled
+258,11,Navigation System Check,2025-04-24,111766.71,In Progress
+259,8,Engine Service,2026-04-04,139089.56,Completed
+260,3,Hull Inspection,2025-04-19,133218.26,In Progress
+261,3,Propeller Repair,2024-07-23,131603.41,Scheduled
+262,18,Engine Service,2025-03-02,61201.79,Scheduled
+263,1,Navigation System Check,2026-06-07,15463.33,Scheduled
+264,9,Electrical Maintenance,2025-03-06,57105.83,In Progress
+265,9,Engine Service,2025-08-04,146559.61,Completed
+266,2,Propeller Repair,2026-04-08,10424.46,Scheduled
+267,14,Propeller Repair,2026-05-16,128141.95,Scheduled
+268,20,Electrical Maintenance,2024-10-15,60831.37,Completed
+269,10,Cooling System Service,2026-01-05,145326.58,Scheduled
+270,12,Hull Inspection,2025-08-02,57385.83,Completed
+271,10,Navigation System Check,2025-11-27,89239.5,Completed
+272,10,Electrical Maintenance,2025-06-30,66624.85,Scheduled
+273,15,Electrical Maintenance,2025-05-28,13775.23,Completed
+274,17,Engine Service,2025-05-25,106018.65,In Progress
+275,11,Cooling System Service,2025-04-10,16472.38,In Progress
+276,4,Hull Inspection,2025-04-10,101800.2,Completed
+277,13,Propeller Repair,2026-04-15,30648.0,In Progress
+278,12,Engine Service,2025-09-05,85746.56,Completed
+279,12,Navigation System Check,2025-06-06,52835.66,Completed
+280,10,Hull Inspection,2025-08-21,20783.17,Completed
+281,15,Engine Service,2026-02-25,117502.98,Scheduled
+282,3,Cooling System Service,2025-03-28,67761.46,Scheduled
+283,16,Electrical Maintenance,2024-10-07,129229.69,In Progress
+284,13,Hull Inspection,2026-06-30,123690.98,Completed
+285,2,Cooling System Service,2024-11-24,144550.89,Completed
+286,6,Cooling System Service,2025-07-02,40888.2,In Progress
+287,15,Electrical Maintenance,2025-06-08,73412.44,Completed
+288,12,Propeller Repair,2025-04-26,144694.29,Completed
+289,14,Navigation System Check,2024-11-25,41827.02,Scheduled
+290,9,Electrical Maintenance,2025-09-13,91088.58,Scheduled
+291,12,Cooling System Service,2025-10-16,78236.06,Completed
+292,9,Cooling System Service,2024-11-14,49705.07,In Progress
+293,18,Hull Inspection,2025-09-05,31856.95,Completed
+294,3,Hull Inspection,2025-06-14,130272.26,In Progress
+295,5,Propeller Repair,2025-05-03,141550.3,In Progress
+296,9,Electrical Maintenance,2025-02-17,140362.96,In Progress
+297,6,Navigation System Check,2026-04-28,71345.98,In Progress
+298,11,Navigation System Check,2025-12-05,18385.95,Scheduled
+299,10,Navigation System Check,2025-12-27,136875.89,In Progress
+300,10,Engine Service,2025-12-21,133915.21,In Progress
+301,10,Electrical Maintenance,2025-06-15,54264.77,In Progress
+302,9,Electrical Maintenance,2025-11-15,39020.99,In Progress
+303,5,Cooling System Service,2025-02-16,113572.53,In Progress
+304,17,Electrical Maintenance,2026-01-07,86221.73,In Progress
+305,16,Hull Inspection,2025-11-04,74370.69,In Progress
+306,16,Electrical Maintenance,2026-07-09,121406.88,In Progress
+307,16,Hull Inspection,2026-06-29,70650.83,Completed
+308,11,Hull Inspection,2026-06-14,44756.97,Completed
+309,12,Engine Service,2026-05-07,86620.91,In Progress
+310,15,Engine Service,2024-09-26,66400.9,In Progress
+311,19,Electrical Maintenance,2024-09-17,49458.66,Scheduled
+312,15,Electrical Maintenance,2026-03-28,66639.92,Scheduled
+313,2,Cooling System Service,2026-04-22,93539.22,In Progress
+314,4,Navigation System Check,2024-09-29,32510.35,Scheduled
+315,6,Electrical Maintenance,2024-09-18,126597.54,Completed
+316,11,Navigation System Check,2025-11-27,100384.06,In Progress
+317,7,Engine Service,2024-07-23,70007.05,In Progress
+318,16,Engine Service,2025-11-01,81987.36,Scheduled
+319,14,Electrical Maintenance,2026-07-05,51191.04,Completed
+320,1,Cooling System Service,2025-05-26,59341.35,In Progress
+321,14,Cooling System Service,2024-09-29,119003.99,In Progress
+322,19,Cooling System Service,2025-07-31,102281.61,Scheduled
+323,16,Engine Service,2026-02-13,100928.22,Scheduled
+324,15,Electrical Maintenance,2026-02-14,145066.01,Completed
+325,9,Engine Service,2025-11-07,56538.44,Scheduled
+326,15,Engine Service,2026-07-01,24541.53,Scheduled
+327,1,Cooling System Service,2025-09-07,17405.01,Scheduled
+328,10,Propeller Repair,2024-09-26,94566.8,Completed
+329,20,Cooling System Service,2025-11-15,95333.03,In Progress
+330,11,Electrical Maintenance,2025-06-20,122775.16,Completed
+331,12,Electrical Maintenance,2025-08-05,149037.44,Completed
+332,16,Propeller Repair,2025-10-05,142717.76,Scheduled
+333,18,Propeller Repair,2026-03-28,56755.81,In Progress
+334,11,Cooling System Service,2024-08-05,102020.07,Scheduled
+335,13,Cooling System Service,2025-12-11,64450.07,Completed
+336,11,Cooling System Service,2025-02-21,44365.62,Completed
+337,1,Cooling System Service,2026-05-03,136178.92,Scheduled
+338,1,Navigation System Check,2025-06-02,135282.07,Completed
+339,1,Cooling System Service,2024-12-22,70151.08,Scheduled
+340,16,Hull Inspection,2024-12-31,81555.97,In Progress
+341,5,Electrical Maintenance,2026-03-06,61415.65,Scheduled
+342,17,Navigation System Check,2025-06-29,77207.04,In Progress
+343,18,Navigation System Check,2025-09-12,148691.76,Completed
+344,14,Electrical Maintenance,2025-05-02,8313.36,Scheduled
+345,14,Navigation System Check,2024-10-07,83344.4,In Progress
+346,6,Electrical Maintenance,2024-12-09,68100.93,Scheduled
+347,9,Navigation System Check,2026-05-07,30009.51,In Progress
+348,10,Hull Inspection,2025-07-10,105334.76,Completed
+349,2,Electrical Maintenance,2024-10-15,92457.79,Scheduled
+350,4,Electrical Maintenance,2025-04-09,56458.63,Scheduled
+351,16,Electrical Maintenance,2026-03-19,103710.66,Scheduled
+352,5,Propeller Repair,2026-06-20,76191.02,Scheduled
+353,10,Navigation System Check,2025-07-06,149271.48,In Progress
+354,4,Electrical Maintenance,2025-05-27,32991.48,In Progress
+355,14,Navigation System Check,2026-06-16,53382.57,In Progress
+356,16,Hull Inspection,2026-04-09,54750.56,Completed
+357,12,Engine Service,2025-11-23,19370.73,In Progress
+358,3,Propeller Repair,2026-01-08,66928.3,Scheduled
+359,17,Engine Service,2026-03-12,74651.95,In Progress
+360,5,Hull Inspection,2026-02-06,12753.27,In Progress
+361,2,Engine Service,2025-05-14,80963.45,Completed
+362,7,Cooling System Service,2024-07-16,49641.72,In Progress
+363,19,Engine Service,2026-07-10,25505.77,Scheduled
+364,10,Hull Inspection,2025-04-27,30788.25,Scheduled
+365,19,Cooling System Service,2026-03-10,30460.6,Scheduled
+366,20,Propeller Repair,2024-12-31,19162.01,Completed
+367,3,Cooling System Service,2025-08-09,60003.54,In Progress
+368,12,Navigation System Check,2025-02-16,93910.04,Completed
+369,6,Navigation System Check,2025-02-03,127822.26,Scheduled
+370,9,Engine Service,2026-05-25,40855.2,Completed
+371,18,Hull Inspection,2025-12-04,85228.19,In Progress
+372,4,Propeller Repair,2025-02-01,68023.65,Scheduled
+373,19,Propeller Repair,2025-03-06,18903.79,Completed
+374,5,Engine Service,2026-04-23,122409.49,Completed
+375,19,Cooling System Service,2026-06-12,147299.33,Scheduled
+376,20,Electrical Maintenance,2026-03-20,147660.24,In Progress
+377,14,Cooling System Service,2026-06-17,89051.33,Completed
+378,7,Navigation System Check,2025-05-29,142379.63,Scheduled
+379,7,Navigation System Check,2025-12-15,102971.4,In Progress
+380,16,Propeller Repair,2025-01-14,132677.49,In Progress
+381,10,Hull Inspection,2024-07-14,81835.67,Scheduled
+382,13,Hull Inspection,2026-06-10,73736.49,Scheduled
+383,8,Propeller Repair,2026-06-17,96032.2,In Progress
+384,11,Engine Service,2025-05-28,111591.2,Completed
+385,6,Electrical Maintenance,2024-08-05,73860.23,Completed
+386,3,Electrical Maintenance,2024-07-23,88440.96,Completed
+387,13,Hull Inspection,2024-07-31,56873.75,Scheduled
+388,12,Hull Inspection,2024-11-07,27901.37,Scheduled
+389,20,Navigation System Check,2026-03-17,26125.03,In Progress
+390,10,Cooling System Service,2025-04-27,117233.68,In Progress
+391,8,Cooling System Service,2026-04-25,72548.66,Scheduled
+392,18,Cooling System Service,2026-04-06,71898.22,In Progress
+393,16,Navigation System Check,2025-08-18,133332.68,In Progress
+394,17,Cooling System Service,2026-04-08,81342.39,Scheduled
+395,20,Engine Service,2026-02-06,121193.82,In Progress
+396,14,Electrical Maintenance,2025-10-19,29032.54,Scheduled
+397,16,Propeller Repair,2025-03-14,77190.2,In Progress
+398,13,Navigation System Check,2025-03-28,17102.43,Scheduled
+399,1,Electrical Maintenance,2024-11-20,60012.97,Completed
+400,20,Electrical Maintenance,2025-09-28,130599.01,Scheduled
+401,11,Hull Inspection,2025-06-10,126053.34,Scheduled
+402,4,Cooling System Service,2025-01-14,50927.82,Completed
+403,3,Cooling System Service,2025-09-15,79499.92,Completed
+404,1,Propeller Repair,2025-05-10,7927.22,Completed
+405,1,Electrical Maintenance,2024-12-07,121822.65,In Progress
+406,3,Hull Inspection,2025-11-01,91295.56,Scheduled
+407,8,Cooling System Service,2025-11-23,41031.6,Completed
+408,6,Electrical Maintenance,2025-05-12,57839.88,In Progress
+409,4,Propeller Repair,2026-04-15,94946.96,Completed
+410,12,Propeller Repair,2024-08-20,9344.81,In Progress
+411,7,Propeller Repair,2026-03-25,35308.81,Completed
+412,3,Engine Service,2026-07-04,132927.6,In Progress
+413,11,Navigation System Check,2025-10-02,48810.71,Scheduled
+414,15,Hull Inspection,2025-06-09,143386.82,Completed
+415,8,Electrical Maintenance,2024-10-19,13342.84,Completed
+416,3,Cooling System Service,2026-07-10,105492.92,Scheduled
+417,19,Hull Inspection,2025-11-17,18379.95,Scheduled
+418,12,Electrical Maintenance,2025-05-10,142978.34,Scheduled
+419,8,Engine Service,2026-01-27,31808.37,Completed
+420,15,Hull Inspection,2024-11-22,70705.91,Completed
+421,20,Electrical Maintenance,2025-05-20,122636.31,In Progress
+422,2,Engine Service,2026-06-13,127011.64,Completed
+423,4,Cooling System Service,2025-03-15,132764.59,Scheduled
+424,19,Hull Inspection,2025-08-16,64991.06,Completed
+425,18,Navigation System Check,2024-11-11,128661.85,Completed
+426,9,Engine Service,2025-06-15,147509.7,Scheduled
+427,3,Hull Inspection,2025-01-06,81011.63,Scheduled
+428,9,Cooling System Service,2024-09-26,91066.42,Scheduled
+429,2,Hull Inspection,2026-01-13,137754.72,Scheduled
+430,3,Propeller Repair,2026-03-25,41184.93,In Progress
+431,2,Propeller Repair,2024-10-17,125157.28,Completed
+432,3,Navigation System Check,2025-08-06,108126.93,Completed
+433,2,Propeller Repair,2024-10-10,54149.46,Completed
+434,11,Cooling System Service,2025-11-13,40151.38,Completed
+435,4,Navigation System Check,2025-10-02,141840.58,In Progress
+436,14,Engine Service,2026-03-12,125426.62,Completed
+437,16,Electrical Maintenance,2025-05-11,92061.68,Completed
+438,9,Electrical Maintenance,2026-04-26,149520.04,In Progress
+439,14,Electrical Maintenance,2026-02-22,12204.38,Scheduled
+440,9,Navigation System Check,2025-11-10,127188.54,Scheduled
+441,13,Hull Inspection,2026-06-22,50939.52,Scheduled
+442,1,Propeller Repair,2025-01-29,29525.44,Scheduled
+443,13,Propeller Repair,2026-04-22,114782.66,Scheduled
+444,19,Propeller Repair,2025-09-13,101124.1,In Progress
+445,17,Electrical Maintenance,2024-11-11,114746.34,In Progress
+446,16,Propeller Repair,2025-03-18,128646.38,Completed
+447,17,Hull Inspection,2024-12-16,77303.22,Scheduled
+448,4,Engine Service,2024-09-21,48515.85,In Progress
+449,4,Electrical Maintenance,2024-09-21,13049.91,In Progress
+450,1,Engine Service,2024-07-30,87290.73,In Progress
+451,11,Propeller Repair,2025-06-15,137020.79,Completed
+452,18,Hull Inspection,2024-07-19,63216.56,In Progress
+453,18,Electrical Maintenance,2025-11-11,128290.29,Scheduled
+454,2,Propeller Repair,2026-03-01,44270.6,Scheduled
+455,3,Propeller Repair,2025-10-14,136389.85,Scheduled
+456,5,Navigation System Check,2024-11-06,146073.7,Scheduled
+457,5,Cooling System Service,2024-08-01,63638.66,In Progress
+458,1,Navigation System Check,2025-11-03,83128.66,In Progress
+459,12,Engine Service,2026-01-11,14395.64,Completed
+460,8,Electrical Maintenance,2025-09-06,102016.84,In Progress
+461,14,Hull Inspection,2026-06-26,64552.52,Scheduled
+462,20,Electrical Maintenance,2024-09-10,11235.06,Completed
+463,9,Engine Service,2025-09-28,64592.18,In Progress
+464,17,Engine Service,2025-05-04,47747.89,Completed
+465,15,Electrical Maintenance,2024-07-30,100622.49,Completed
+466,15,Cooling System Service,2026-02-07,6538.4,Scheduled
+467,18,Engine Service,2026-02-01,135742.7,Completed
+468,14,Propeller Repair,2024-10-20,88633.32,Completed
+469,8,Navigation System Check,2025-06-28,113494.53,Scheduled
+470,13,Electrical Maintenance,2025-11-15,111893.81,In Progress
+471,2,Propeller Repair,2025-11-13,41478.43,Scheduled
+472,3,Propeller Repair,2026-03-06,10475.01,Scheduled
+473,14,Engine Service,2025-04-15,16647.54,Scheduled
+474,12,Engine Service,2024-12-02,108002.02,In Progress
+475,1,Engine Service,2025-01-13,135372.74,Scheduled
+476,18,Propeller Repair,2025-11-29,30957.81,Scheduled
+477,12,Propeller Repair,2026-06-08,71200.25,Completed
+478,17,Cooling System Service,2024-12-30,67044.66,Scheduled
+479,16,Engine Service,2025-02-26,67852.95,Scheduled
+480,5,Cooling System Service,2024-12-08,18389.26,In Progress
+481,6,Hull Inspection,2025-08-30,85218.89,Completed
+482,10,Navigation System Check,2026-04-24,130299.54,Scheduled
+483,7,Engine Service,2025-01-17,142848.63,In Progress
+484,5,Engine Service,2026-01-26,57545.15,Scheduled
+485,6,Cooling System Service,2026-03-08,57713.84,Scheduled
+486,18,Hull Inspection,2026-03-29,33460.46,Scheduled
+487,9,Cooling System Service,2026-03-13,12885.83,In Progress
+488,19,Engine Service,2025-04-30,29733.81,Completed
+489,12,Navigation System Check,2026-03-01,89679.62,Scheduled
+490,10,Cooling System Service,2025-01-29,72472.0,Scheduled
+491,19,Cooling System Service,2025-12-05,127868.17,In Progress
+492,1,Engine Service,2024-08-20,30573.09,Completed
+493,11,Electrical Maintenance,2025-02-09,120651.61,Completed
+494,18,Hull Inspection,2024-09-13,65166.52,In Progress
+495,1,Navigation System Check,2026-07-07,83258.97,Completed
+496,12,Electrical Maintenance,2024-10-30,124451.37,Completed
+497,3,Electrical Maintenance,2025-11-10,131874.22,Completed
+498,2,Cooling System Service,2024-07-28,99796.75,In Progress
+499,8,Electrical Maintenance,2025-11-18,14028.97,Scheduled
+500,11,Navigation System Check,2025-10-03,56002.64,In Progress
+501,4,Propeller Repair,2026-05-15,22871.21,Scheduled
+502,13,Engine Service,2024-09-29,68160.98,Scheduled
+503,5,Navigation System Check,2024-10-05,63851.07,Scheduled
+504,18,Electrical Maintenance,2025-07-02,138935.33,In Progress
+505,7,Electrical Maintenance,2026-07-01,129102.72,Completed
+506,5,Propeller Repair,2025-10-16,40303.05,Scheduled
+507,17,Electrical Maintenance,2024-10-14,32261.09,Completed
+508,2,Navigation System Check,2024-10-02,26484.94,Scheduled
+509,9,Propeller Repair,2024-10-29,11670.09,In Progress
+510,1,Electrical Maintenance,2025-02-15,94094.44,Completed
+511,20,Electrical Maintenance,2025-01-30,86076.69,Scheduled
+512,7,Cooling System Service,2026-06-05,130003.54,Scheduled
+513,4,Navigation System Check,2024-11-28,137641.3,In Progress
+514,10,Engine Service,2024-09-21,114427.03,Completed
+515,1,Electrical Maintenance,2024-09-09,61478.94,In Progress
+516,10,Navigation System Check,2025-07-29,46643.46,Completed
+517,19,Hull Inspection,2026-04-28,143425.05,Completed
+518,9,Electrical Maintenance,2025-04-17,13986.76,In Progress
+519,11,Cooling System Service,2026-06-19,108612.46,Completed
+520,18,Navigation System Check,2026-04-23,105965.35,In Progress
+521,16,Engine Service,2024-12-19,60652.89,In Progress
+522,8,Electrical Maintenance,2025-05-10,59079.64,Completed
+523,10,Propeller Repair,2024-09-27,72784.38,In Progress
+524,2,Cooling System Service,2025-07-27,125399.57,Scheduled
+525,18,Hull Inspection,2026-03-20,13364.34,Scheduled
+526,1,Hull Inspection,2024-07-28,75843.14,In Progress
+527,19,Engine Service,2025-05-28,28171.84,Scheduled
+528,14,Propeller Repair,2024-09-06,58407.62,Completed
+529,1,Cooling System Service,2025-07-23,141887.25,Completed
+530,11,Cooling System Service,2025-11-08,120285.83,Completed
+531,20,Navigation System Check,2024-09-08,139503.47,Scheduled
+532,16,Propeller Repair,2024-12-21,48323.43,Completed
+533,18,Navigation System Check,2025-12-26,117345.81,In Progress
+534,10,Hull Inspection,2025-06-02,75283.66,Completed
+535,13,Hull Inspection,2025-04-28,79025.58,In Progress
+536,11,Engine Service,2026-06-02,69439.77,Scheduled
+537,11,Hull Inspection,2025-03-11,31648.73,Scheduled
+538,5,Navigation System Check,2025-11-15,57305.62,Scheduled
+539,12,Engine Service,2026-06-16,21974.62,Scheduled
+540,6,Propeller Repair,2025-06-26,72876.68,Completed
+541,15,Navigation System Check,2026-03-31,78970.99,In Progress
+542,12,Engine Service,2024-11-13,109335.32,Completed
+543,7,Navigation System Check,2024-11-27,113195.22,Completed
+544,17,Cooling System Service,2025-02-28,43748.82,In Progress
+545,1,Propeller Repair,2024-07-18,113555.34,Scheduled
+546,4,Hull Inspection,2026-06-12,8199.53,In Progress
+547,1,Electrical Maintenance,2024-11-26,42452.23,Completed
+548,9,Cooling System Service,2025-12-05,146725.26,Completed
+549,11,Electrical Maintenance,2025-09-24,89169.2,Completed
+550,7,Hull Inspection,2025-11-13,73559.18,In Progress
+551,20,Hull Inspection,2025-10-25,118766.11,Scheduled
+552,18,Navigation System Check,2026-05-05,134526.98,In Progress
+553,9,Electrical Maintenance,2024-08-04,37788.31,Scheduled
+554,20,Hull Inspection,2024-10-10,11096.13,Completed
+555,12,Hull Inspection,2025-04-03,128361.8,In Progress
+556,2,Electrical Maintenance,2025-04-06,146920.22,Scheduled
+557,14,Hull Inspection,2025-07-21,64662.81,Completed
+558,15,Engine Service,2025-10-30,26563.23,Completed
+559,7,Electrical Maintenance,2025-10-20,34751.56,Scheduled
+560,20,Engine Service,2025-09-08,24851.01,Scheduled
+561,18,Engine Service,2024-07-14,87286.37,Scheduled
+562,13,Navigation System Check,2024-11-11,46638.87,Completed
+563,14,Propeller Repair,2025-08-20,35096.53,Scheduled
+564,12,Cooling System Service,2026-02-07,105534.56,Completed
+565,10,Cooling System Service,2025-01-24,145465.63,In Progress
+566,20,Propeller Repair,2026-06-30,59060.73,Scheduled
+567,18,Engine Service,2024-10-13,58383.19,In Progress
+568,19,Propeller Repair,2024-12-07,148873.79,Scheduled
+569,13,Cooling System Service,2025-10-24,38743.03,In Progress
+570,4,Navigation System Check,2024-08-02,69923.21,In Progress
+571,19,Electrical Maintenance,2025-08-31,132224.1,Completed
+572,8,Cooling System Service,2024-07-28,115149.93,Completed
+573,7,Engine Service,2025-08-17,45772.71,Completed
+574,8,Hull Inspection,2025-08-12,105267.77,In Progress
+575,8,Engine Service,2026-02-22,100905.13,Scheduled
+576,1,Hull Inspection,2024-11-06,52037.4,In Progress
+577,5,Electrical Maintenance,2024-12-26,7342.43,Completed
+578,1,Propeller Repair,2026-05-15,40548.04,In Progress
+579,14,Electrical Maintenance,2025-04-20,67167.5,Scheduled
+580,15,Engine Service,2024-10-08,122708.19,In Progress
+581,5,Electrical Maintenance,2026-06-08,11209.53,Completed
+582,15,Propeller Repair,2024-12-26,74111.63,In Progress
+583,20,Electrical Maintenance,2024-08-02,143092.73,Completed
+584,14,Navigation System Check,2025-03-22,9196.81,Completed
+585,16,Hull Inspection,2024-10-26,81837.79,In Progress
+586,17,Hull Inspection,2024-12-28,34180.87,Completed
+587,19,Electrical Maintenance,2024-09-13,9283.67,In Progress
+588,19,Navigation System Check,2026-01-27,29610.23,Scheduled
+589,16,Engine Service,2025-12-30,96481.18,Scheduled
+590,12,Engine Service,2026-07-11,80927.52,Scheduled
+591,5,Engine Service,2024-10-17,5461.23,In Progress
+592,14,Hull Inspection,2025-02-03,63545.93,In Progress
+593,6,Navigation System Check,2025-02-08,99092.86,Completed
+594,14,Navigation System Check,2025-07-20,142377.92,Scheduled
+595,1,Engine Service,2024-12-12,59868.22,Scheduled
+596,17,Cooling System Service,2024-09-20,136670.57,Completed
+597,6,Electrical Maintenance,2025-04-07,90259.05,Scheduled
+598,6,Propeller Repair,2026-01-11,29919.45,In Progress
+599,9,Electrical Maintenance,2025-09-12,51766.18,Completed
+600,14,Navigation System Check,2025-11-29,117555.13,In Progress
+601,15,Navigation System Check,2025-02-24,24453.85,In Progress
+602,10,Engine Service,2025-07-08,101544.82,In Progress
+603,15,Navigation System Check,2026-02-09,69215.53,Completed
+604,4,Engine Service,2026-03-31,85853.39,In Progress
+605,7,Propeller Repair,2025-07-31,86020.88,Completed
+606,20,Navigation System Check,2025-06-14,137546.98,Scheduled
+607,9,Propeller Repair,2025-08-13,136707.65,Scheduled
+608,18,Navigation System Check,2025-05-17,11456.28,Scheduled
+609,18,Hull Inspection,2026-06-27,32897.64,Scheduled
+610,11,Navigation System Check,2024-12-07,59686.27,In Progress
+611,15,Cooling System Service,2025-01-21,96988.23,Scheduled
+612,2,Hull Inspection,2024-11-22,19494.03,Completed
+613,17,Cooling System Service,2024-12-11,9285.1,In Progress
+614,14,Cooling System Service,2025-12-26,110433.85,Scheduled
+615,2,Propeller Repair,2026-04-29,138675.5,In Progress
+616,19,Electrical Maintenance,2026-05-31,97135.04,Scheduled
+617,8,Cooling System Service,2026-01-19,8523.0,Scheduled
+618,18,Engine Service,2025-02-14,127070.3,Completed
+619,15,Navigation System Check,2025-05-12,30081.81,In Progress
+620,11,Cooling System Service,2024-09-28,138685.16,Completed
+621,15,Engine Service,2025-10-07,23374.86,In Progress
+622,17,Navigation System Check,2026-03-19,76991.28,Scheduled
+623,3,Propeller Repair,2026-02-26,119045.31,Scheduled
+624,16,Navigation System Check,2025-10-10,142816.2,Completed
+625,8,Cooling System Service,2025-03-10,111429.66,Completed
+626,3,Propeller Repair,2024-11-16,123689.58,Completed
+627,16,Cooling System Service,2026-03-19,54042.0,Completed
+628,9,Electrical Maintenance,2024-12-17,91159.06,Scheduled
+629,9,Hull Inspection,2026-01-22,33477.03,Completed
+630,16,Navigation System Check,2025-07-24,28062.24,Completed
+631,2,Propeller Repair,2025-06-12,99145.61,In Progress
+632,16,Electrical Maintenance,2026-05-27,68031.56,Completed
+633,17,Propeller Repair,2025-06-22,124612.4,Scheduled
+634,17,Propeller Repair,2025-06-05,108672.49,Scheduled
+635,9,Engine Service,2025-10-17,115776.16,Scheduled
+636,15,Electrical Maintenance,2026-02-11,47673.86,Scheduled
+637,5,Engine Service,2025-02-07,91985.31,In Progress
+638,16,Navigation System Check,2026-04-05,101019.59,Scheduled
+639,11,Cooling System Service,2025-03-15,23156.18,Scheduled
+640,10,Hull Inspection,2025-11-06,43143.96,In Progress
+641,14,Electrical Maintenance,2024-10-02,70890.49,In Progress
+642,6,Navigation System Check,2025-10-25,93029.71,Scheduled
+643,6,Hull Inspection,2025-05-04,147488.05,Scheduled
+644,16,Navigation System Check,2025-06-09,44339.69,Scheduled
+645,1,Engine Service,2024-12-13,50592.89,Scheduled
+646,4,Hull Inspection,2025-09-24,79930.79,Scheduled
+647,8,Navigation System Check,2025-04-11,64037.42,In Progress
+648,17,Hull Inspection,2025-04-27,148408.21,In Progress
+649,5,Hull Inspection,2026-06-08,125975.84,In Progress
+650,20,Navigation System Check,2025-11-14,61590.16,Completed
+651,12,Cooling System Service,2026-04-08,132770.04,Scheduled
+652,17,Cooling System Service,2024-08-29,66083.84,In Progress
+653,14,Electrical Maintenance,2025-06-25,147528.68,Completed
+654,8,Propeller Repair,2024-11-17,63209.4,Scheduled
+655,9,Cooling System Service,2026-06-01,85423.02,In Progress
+656,10,Hull Inspection,2024-08-06,76138.82,Completed
+657,10,Navigation System Check,2025-08-12,28335.08,Completed
+658,16,Hull Inspection,2025-01-23,95900.01,Completed
+659,13,Engine Service,2025-10-09,12581.63,Completed
+660,5,Electrical Maintenance,2025-05-25,64825.65,Scheduled
+661,13,Cooling System Service,2025-02-23,125053.65,In Progress
+662,14,Engine Service,2025-10-23,46287.75,Completed
+663,19,Engine Service,2026-04-14,5921.45,In Progress
+664,4,Electrical Maintenance,2026-05-23,61873.04,In Progress
+665,19,Propeller Repair,2025-11-24,49791.32,Scheduled
+666,8,Engine Service,2025-08-27,12928.42,Scheduled
+667,17,Propeller Repair,2025-04-10,128860.67,Completed
+668,16,Cooling System Service,2025-05-16,48226.78,In Progress
+669,6,Engine Service,2024-08-03,137143.39,Scheduled
+670,6,Cooling System Service,2024-10-08,23927.38,In Progress
+671,18,Navigation System Check,2024-11-27,78434.79,Scheduled
+672,7,Engine Service,2026-03-31,77365.86,Completed
+673,6,Engine Service,2025-03-18,64691.61,Scheduled
+674,12,Electrical Maintenance,2025-06-09,87584.8,Completed
+675,2,Cooling System Service,2026-03-17,69878.0,In Progress
+676,18,Cooling System Service,2024-12-02,101836.09,Completed
+677,4,Electrical Maintenance,2025-04-14,18514.95,In Progress
+678,9,Engine Service,2025-01-17,97702.9,Scheduled
+679,2,Engine Service,2024-09-05,64036.12,Completed
+680,5,Electrical Maintenance,2024-12-25,149122.45,Scheduled
+681,8,Propeller Repair,2025-12-03,125647.07,In Progress
+682,10,Cooling System Service,2025-04-25,65015.12,Completed
+683,14,Cooling System Service,2025-04-25,104443.16,Scheduled
+684,2,Propeller Repair,2024-10-31,146107.48,Scheduled
+685,16,Electrical Maintenance,2026-03-08,102427.13,Scheduled
+686,3,Engine Service,2025-03-12,149415.42,Completed
+687,6,Navigation System Check,2024-10-13,59231.24,In Progress
+688,12,Hull Inspection,2024-07-18,108972.07,In Progress
+689,18,Cooling System Service,2025-03-15,77287.28,Scheduled
+690,20,Cooling System Service,2025-12-27,135537.96,Scheduled
+691,11,Navigation System Check,2024-07-19,140139.06,Completed
+692,2,Propeller Repair,2026-01-18,109927.47,In Progress
+693,12,Propeller Repair,2025-03-23,28729.36,In Progress
+694,6,Hull Inspection,2024-12-24,12211.41,Completed
+695,13,Propeller Repair,2025-07-07,110637.48,Completed
+696,8,Cooling System Service,2025-09-24,145098.77,Completed
+697,20,Electrical Maintenance,2026-03-20,71407.76,Scheduled
+698,10,Cooling System Service,2025-03-17,117308.0,Completed
+699,8,Cooling System Service,2026-06-09,146413.46,In Progress
+700,10,Propeller Repair,2025-01-07,103470.26,In Progress
+701,14,Electrical Maintenance,2025-09-20,105518.11,In Progress
+702,10,Cooling System Service,2024-08-31,12799.92,Scheduled
+703,15,Hull Inspection,2025-05-06,42965.07,In Progress
+704,13,Cooling System Service,2025-02-16,44722.42,In Progress
+705,16,Hull Inspection,2025-10-21,119129.08,In Progress
+706,17,Hull Inspection,2024-12-22,100916.97,Scheduled
+707,4,Navigation System Check,2025-08-24,120287.69,Scheduled
+708,15,Cooling System Service,2024-12-26,135194.05,In Progress
+709,3,Engine Service,2024-09-28,9667.78,In Progress
+710,15,Navigation System Check,2025-09-19,47278.4,Completed
+711,20,Navigation System Check,2025-02-11,28931.3,In Progress
+712,8,Engine Service,2026-01-18,59994.19,Scheduled
+713,5,Engine Service,2025-10-26,23658.12,Completed
+714,14,Propeller Repair,2026-05-28,78358.47,In Progress
+715,16,Engine Service,2026-03-30,145289.14,Completed
+716,10,Navigation System Check,2026-05-09,90860.23,Completed
+717,11,Cooling System Service,2025-12-14,57740.5,In Progress
+718,19,Navigation System Check,2024-09-07,17846.1,In Progress
+719,9,Hull Inspection,2025-09-29,43352.37,Scheduled
+720,13,Propeller Repair,2026-06-04,144382.48,In Progress
+721,5,Hull Inspection,2025-11-24,46589.11,Scheduled
+722,9,Engine Service,2025-06-03,108924.65,Scheduled
+723,1,Navigation System Check,2025-12-22,116965.0,Scheduled
+724,7,Engine Service,2026-02-18,141298.5,Completed
+725,19,Propeller Repair,2025-06-14,93500.92,Scheduled
+726,8,Propeller Repair,2025-03-14,140278.76,In Progress
+727,9,Propeller Repair,2026-04-03,94809.74,In Progress
+728,16,Hull Inspection,2025-03-16,149538.2,In Progress
+729,4,Hull Inspection,2024-12-11,80841.83,Completed
+730,4,Engine Service,2024-12-11,31460.78,Scheduled
+731,5,Engine Service,2024-08-18,145957.98,In Progress
+732,3,Propeller Repair,2026-03-26,42123.99,Scheduled
+733,18,Navigation System Check,2025-07-29,89625.5,Scheduled
+734,15,Engine Service,2025-08-02,75700.99,Scheduled
+735,1,Electrical Maintenance,2024-08-16,8645.04,Scheduled
+736,1,Cooling System Service,2025-02-09,63316.19,Completed
+737,13,Cooling System Service,2025-06-03,36510.37,Scheduled
+738,13,Hull Inspection,2024-10-11,140092.86,In Progress
+739,7,Hull Inspection,2024-10-15,66974.82,Scheduled
+740,5,Engine Service,2025-06-27,143878.35,Scheduled
+741,20,Navigation System Check,2024-11-20,12623.63,In Progress
+742,16,Engine Service,2025-10-21,74783.2,In Progress
+743,8,Electrical Maintenance,2025-03-21,92618.55,In Progress
+744,16,Electrical Maintenance,2025-10-13,101216.19,Completed
+745,7,Navigation System Check,2025-05-04,90393.0,Scheduled
+746,7,Electrical Maintenance,2025-01-10,87028.29,Completed
+747,17,Propeller Repair,2025-10-01,57482.55,Scheduled
+748,4,Cooling System Service,2024-07-27,121942.33,In Progress
+749,8,Navigation System Check,2025-02-17,137599.67,Scheduled
+750,19,Hull Inspection,2024-07-24,81459.64,Scheduled
+751,5,Cooling System Service,2025-11-22,92680.73,Completed
+752,14,Propeller Repair,2026-03-11,20175.68,In Progress
+753,19,Propeller Repair,2026-05-06,29062.31,Scheduled
+754,15,Navigation System Check,2025-10-01,125520.29,Scheduled
+755,4,Propeller Repair,2024-07-14,98203.18,In Progress
+756,8,Hull Inspection,2026-06-19,144371.79,Completed
+757,15,Navigation System Check,2025-07-04,141413.17,Completed
+758,3,Cooling System Service,2025-02-16,35908.81,Scheduled
+759,16,Propeller Repair,2024-10-20,135027.83,Completed
+760,20,Electrical Maintenance,2026-04-25,113668.82,Scheduled
+761,13,Propeller Repair,2025-05-19,96414.93,Completed
+762,4,Engine Service,2024-08-08,121256.82,Completed
+763,6,Electrical Maintenance,2026-06-06,81609.87,Scheduled
+764,20,Navigation System Check,2025-08-29,56732.53,In Progress
+765,15,Engine Service,2026-06-24,116425.23,Scheduled
+766,4,Cooling System Service,2025-08-24,23159.29,Scheduled
+767,8,Navigation System Check,2024-08-10,135133.87,Completed
+768,14,Hull Inspection,2025-03-30,18855.3,In Progress
+769,1,Propeller Repair,2025-11-23,135549.18,Scheduled
+770,13,Navigation System Check,2024-07-23,35188.11,In Progress
+771,18,Electrical Maintenance,2024-09-02,96886.06,In Progress
+772,6,Cooling System Service,2025-07-10,131294.01,Scheduled
+773,10,Cooling System Service,2024-09-22,127168.91,Scheduled
+774,6,Hull Inspection,2026-04-16,62307.22,In Progress
+775,20,Electrical Maintenance,2026-03-26,51002.6,Completed
+776,3,Cooling System Service,2025-05-29,132856.85,Completed
+777,9,Hull Inspection,2026-01-23,83163.6,Completed
+778,1,Electrical Maintenance,2025-03-01,52149.88,In Progress
+779,7,Cooling System Service,2025-02-09,19068.73,In Progress
+780,10,Propeller Repair,2025-03-14,99850.23,Scheduled
+781,4,Navigation System Check,2026-02-16,107439.7,Scheduled
+782,9,Propeller Repair,2025-04-05,145515.57,In Progress
+783,13,Hull Inspection,2025-05-17,96784.27,In Progress
+784,7,Navigation System Check,2024-09-10,45303.28,In Progress
+785,5,Electrical Maintenance,2025-09-16,69779.57,In Progress
+786,3,Propeller Repair,2026-03-04,70317.7,Completed
+787,14,Navigation System Check,2025-03-11,53054.92,In Progress
+788,15,Engine Service,2025-07-29,51471.6,Completed
+789,18,Hull Inspection,2025-10-29,55688.33,In Progress
+790,4,Engine Service,2024-08-16,140966.35,Completed
+791,18,Electrical Maintenance,2025-05-12,70675.01,Completed
+792,16,Propeller Repair,2025-02-27,88962.55,Scheduled
+793,9,Cooling System Service,2026-01-02,59126.35,Scheduled
+794,3,Navigation System Check,2025-06-29,64186.4,Scheduled
+795,15,Cooling System Service,2025-07-29,59583.48,Completed
+796,3,Cooling System Service,2026-05-01,53269.65,In Progress
+797,9,Hull Inspection,2025-11-20,44456.06,Completed
+798,3,Engine Service,2026-06-18,148150.07,Scheduled
+799,12,Propeller Repair,2024-10-13,70772.27,In Progress
+800,10,Electrical Maintenance,2026-04-26,58670.59,In Progress
+801,13,Propeller Repair,2025-04-27,113177.18,Completed
+802,5,Navigation System Check,2026-07-09,98218.2,Scheduled
+803,10,Engine Service,2025-11-02,115854.56,Scheduled
+804,1,Electrical Maintenance,2024-09-28,80349.55,In Progress
+805,1,Cooling System Service,2024-08-02,27024.17,Completed
+806,2,Navigation System Check,2024-12-31,118596.07,Scheduled
+807,6,Engine Service,2024-08-17,50039.71,Scheduled
+808,1,Electrical Maintenance,2026-04-13,126489.3,Scheduled
+809,11,Hull Inspection,2024-07-19,128215.83,Scheduled
+810,8,Engine Service,2024-10-26,51686.76,Scheduled
+811,6,Navigation System Check,2024-09-30,91479.59,Scheduled
+812,17,Engine Service,2025-03-18,97067.06,Scheduled
+813,5,Navigation System Check,2026-05-11,34346.96,In Progress
+814,13,Engine Service,2025-12-27,55984.45,Completed
+815,16,Engine Service,2026-01-24,129499.44,Completed
+816,14,Electrical Maintenance,2025-06-14,22654.82,In Progress
+817,2,Hull Inspection,2025-01-02,67852.45,Scheduled
+818,2,Propeller Repair,2024-11-20,88546.1,Scheduled
+819,4,Engine Service,2024-09-17,71717.57,In Progress
+820,16,Electrical Maintenance,2024-12-06,93273.32,In Progress
+821,7,Engine Service,2026-01-24,91191.23,Scheduled
+822,14,Electrical Maintenance,2026-06-11,9680.52,In Progress
+823,13,Cooling System Service,2026-04-02,12060.11,Scheduled
+824,9,Navigation System Check,2025-04-23,65927.71,Completed
+825,5,Hull Inspection,2026-04-05,92737.51,In Progress
+826,8,Engine Service,2026-06-12,79401.75,Scheduled
+827,18,Navigation System Check,2025-09-01,50090.7,Scheduled
+828,15,Navigation System Check,2024-07-14,83177.99,In Progress
+829,5,Propeller Repair,2026-07-06,117764.16,Scheduled
+830,12,Navigation System Check,2025-12-27,63473.84,In Progress
+831,13,Navigation System Check,2026-05-16,104551.09,Completed
+832,15,Propeller Repair,2024-08-20,138486.53,Completed
+833,8,Engine Service,2025-01-28,131542.78,Completed
+834,19,Cooling System Service,2026-05-28,68839.81,Scheduled
+835,9,Electrical Maintenance,2026-03-12,123084.16,In Progress
+836,12,Engine Service,2024-08-13,21770.8,Completed
+837,7,Electrical Maintenance,2024-10-05,70587.52,Completed
+838,3,Engine Service,2024-08-17,126117.04,Scheduled
+839,15,Cooling System Service,2025-03-04,80672.99,Completed
+840,9,Engine Service,2024-09-07,82676.72,In Progress
+841,6,Propeller Repair,2025-01-31,114089.13,Scheduled
+842,10,Navigation System Check,2025-03-23,98171.29,Completed
+843,8,Electrical Maintenance,2025-12-27,16560.71,Scheduled
+844,2,Navigation System Check,2025-10-29,45390.47,In Progress
+845,6,Cooling System Service,2026-03-17,122485.02,Completed
+846,4,Propeller Repair,2026-04-03,136416.19,Scheduled
+847,8,Electrical Maintenance,2025-05-01,147591.93,Completed
+848,8,Engine Service,2025-02-05,132888.06,In Progress
+849,3,Propeller Repair,2026-01-04,20400.17,In Progress
+850,3,Cooling System Service,2024-11-20,39989.79,In Progress
+851,1,Engine Service,2026-06-29,44986.4,Scheduled
+852,20,Engine Service,2024-10-26,49060.25,In Progress
+853,10,Propeller Repair,2025-10-07,91771.64,Completed
+854,12,Cooling System Service,2025-07-03,121784.45,Completed
+855,11,Engine Service,2024-10-12,92702.97,Completed
+856,20,Propeller Repair,2024-10-17,136628.83,Scheduled
+857,18,Navigation System Check,2025-03-16,133561.82,In Progress
+858,3,Navigation System Check,2026-05-11,146722.79,Completed
+859,14,Navigation System Check,2024-11-02,91496.22,Completed
+860,20,Navigation System Check,2026-02-15,127364.09,Scheduled
+861,2,Cooling System Service,2025-10-07,66298.19,In Progress
+862,3,Propeller Repair,2026-05-31,49703.6,Completed
+863,14,Cooling System Service,2026-05-02,66862.94,In Progress
+864,13,Engine Service,2026-06-06,19909.84,Scheduled
+865,5,Navigation System Check,2025-05-28,45354.37,Completed
+866,14,Electrical Maintenance,2025-11-17,12272.18,Completed
+867,11,Cooling System Service,2025-06-23,80237.39,Scheduled
+868,18,Hull Inspection,2025-12-12,45618.93,In Progress
+869,1,Propeller Repair,2024-10-14,95346.04,Scheduled
+870,16,Cooling System Service,2025-08-20,104203.94,In Progress
+871,11,Cooling System Service,2025-08-24,75203.58,Scheduled
+872,1,Engine Service,2025-01-13,38418.54,Completed
+873,3,Propeller Repair,2025-10-02,14352.51,In Progress
+874,14,Engine Service,2025-07-17,69861.88,In Progress
+875,18,Navigation System Check,2025-12-06,68104.55,Completed
+876,10,Navigation System Check,2025-07-26,49043.64,Scheduled
+877,14,Propeller Repair,2025-02-13,98563.86,Completed
+878,20,Propeller Repair,2025-03-18,90520.42,Scheduled
+879,17,Hull Inspection,2026-03-03,31266.71,Scheduled
+880,3,Navigation System Check,2026-01-29,88025.38,Completed
+881,1,Hull Inspection,2025-07-20,129827.48,Scheduled
+882,8,Hull Inspection,2025-01-02,43041.83,In Progress
+883,5,Hull Inspection,2024-09-20,69244.67,Scheduled
+884,16,Engine Service,2025-01-31,82068.05,In Progress
+885,10,Cooling System Service,2026-02-26,28986.57,In Progress
+886,6,Hull Inspection,2025-02-26,94465.2,In Progress
+887,12,Cooling System Service,2026-01-14,58755.99,Completed
+888,9,Propeller Repair,2024-09-13,83040.23,Completed
+889,3,Hull Inspection,2025-04-11,80775.2,Completed
+890,4,Engine Service,2025-09-17,50435.68,Scheduled
+891,16,Electrical Maintenance,2026-04-20,92292.96,Completed
+892,12,Engine Service,2026-05-19,35554.55,In Progress
+893,12,Propeller Repair,2025-01-15,121867.78,Completed
+894,6,Hull Inspection,2025-12-05,73230.09,Completed
+895,17,Hull Inspection,2025-11-25,93420.07,Completed
+896,4,Electrical Maintenance,2026-02-02,51344.39,Completed
+897,11,Hull Inspection,2026-05-06,103807.05,In Progress
+898,8,Hull Inspection,2024-12-17,45420.21,Scheduled
+899,5,Engine Service,2026-01-01,112120.59,In Progress
+900,12,Cooling System Service,2024-09-09,74970.24,In Progress
+901,14,Propeller Repair,2024-09-07,141755.34,Completed
+902,18,Engine Service,2025-07-30,76170.58,Completed
+903,12,Engine Service,2024-08-26,6785.78,In Progress
+904,9,Cooling System Service,2024-12-23,52225.91,Scheduled
+905,17,Engine Service,2024-07-21,149857.53,Scheduled
+906,17,Hull Inspection,2025-12-13,93899.55,Scheduled
+907,2,Electrical Maintenance,2024-12-25,129398.29,In Progress
+908,6,Navigation System Check,2025-07-09,59961.17,Scheduled
+909,12,Navigation System Check,2026-04-07,68899.39,Completed
+910,19,Hull Inspection,2025-05-06,130757.17,In Progress
+911,15,Engine Service,2024-12-03,116092.12,Completed
+912,12,Navigation System Check,2025-07-24,143003.17,In Progress
+913,7,Electrical Maintenance,2024-09-30,7823.07,Completed
+914,12,Propeller Repair,2025-04-01,83081.35,In Progress
+915,5,Electrical Maintenance,2024-12-20,25822.79,Completed
+916,3,Electrical Maintenance,2026-04-04,149074.46,Scheduled
+917,1,Engine Service,2025-10-12,17231.79,Completed
+918,5,Cooling System Service,2026-02-22,141463.29,In Progress
+919,1,Hull Inspection,2025-08-24,126154.0,Completed
+920,10,Electrical Maintenance,2025-08-14,74135.91,Scheduled
+921,13,Cooling System Service,2026-05-08,83998.91,In Progress
+922,14,Hull Inspection,2025-03-11,111736.01,Completed
+923,8,Electrical Maintenance,2026-02-21,148201.96,In Progress
+924,18,Electrical Maintenance,2025-03-10,6145.71,Completed
+925,11,Hull Inspection,2026-01-12,78352.23,In Progress
+926,19,Navigation System Check,2025-06-28,112097.45,Completed
+927,6,Cooling System Service,2025-12-01,26755.11,Completed
+928,20,Electrical Maintenance,2024-11-07,121152.54,Scheduled
+929,15,Cooling System Service,2026-04-30,113424.29,Completed
+930,16,Electrical Maintenance,2025-08-06,44125.24,Scheduled
+931,11,Engine Service,2024-10-01,27987.2,Scheduled
+932,13,Hull Inspection,2026-06-21,141202.95,Completed
+933,1,Navigation System Check,2024-10-20,144881.97,In Progress
+934,7,Propeller Repair,2024-12-27,116883.52,Scheduled
+935,9,Hull Inspection,2026-06-23,90272.51,In Progress
+936,13,Engine Service,2025-04-19,35406.37,Completed
+937,15,Engine Service,2025-05-06,86055.13,Scheduled
+938,2,Cooling System Service,2025-06-27,67715.8,In Progress
+939,7,Navigation System Check,2026-05-16,91829.57,Scheduled
+940,3,Engine Service,2025-11-04,142919.27,In Progress
+941,17,Hull Inspection,2025-08-13,80211.43,Completed
+942,20,Hull Inspection,2024-12-15,15237.47,Completed
+943,19,Navigation System Check,2026-03-08,149989.88,Scheduled
+944,1,Propeller Repair,2025-05-17,105632.4,Scheduled
+945,17,Propeller Repair,2024-12-03,106659.3,Completed
+946,2,Hull Inspection,2024-09-02,66118.84,Completed
+947,1,Propeller Repair,2025-02-11,59607.57,Scheduled
+948,14,Hull Inspection,2025-06-04,50816.88,Completed
+949,19,Electrical Maintenance,2024-11-15,93957.64,Completed
+950,5,Hull Inspection,2025-12-26,51270.06,In Progress
+951,17,Navigation System Check,2025-03-06,94095.56,In Progress
+952,1,Cooling System Service,2026-05-17,145100.36,In Progress
+953,17,Navigation System Check,2025-10-02,140717.29,Completed
+954,17,Engine Service,2025-11-26,18305.51,Completed
+955,15,Engine Service,2024-09-28,45939.87,In Progress
+956,6,Hull Inspection,2024-11-02,107078.61,Completed
+957,8,Electrical Maintenance,2025-07-04,79144.12,In Progress
+958,11,Navigation System Check,2026-05-22,101040.02,Scheduled
+959,9,Propeller Repair,2024-10-02,35365.93,Scheduled
+960,5,Engine Service,2026-02-09,126859.9,Completed
+961,14,Cooling System Service,2024-10-04,108071.98,Scheduled
+962,14,Hull Inspection,2025-01-13,130278.67,Completed
+963,3,Cooling System Service,2024-07-23,90164.26,In Progress
+964,17,Engine Service,2026-06-05,121149.62,Completed
+965,17,Propeller Repair,2025-07-03,106272.13,Completed
+966,19,Electrical Maintenance,2024-12-03,87649.23,Scheduled
+967,11,Electrical Maintenance,2025-02-03,79328.99,Scheduled
+968,6,Engine Service,2024-08-02,85521.98,In Progress
+969,2,Engine Service,2025-07-15,122556.58,In Progress
+970,16,Propeller Repair,2025-12-07,72084.67,In Progress
+971,3,Cooling System Service,2025-08-27,143281.56,Completed
+972,4,Engine Service,2025-06-27,28125.92,Scheduled
+973,12,Navigation System Check,2025-04-10,105304.19,Scheduled
+974,13,Engine Service,2025-02-02,36494.51,Completed
+975,7,Engine Service,2024-10-10,24275.01,Scheduled
+976,17,Engine Service,2026-06-30,69926.67,Completed
+977,10,Hull Inspection,2025-09-11,106971.35,Completed
+978,16,Propeller Repair,2024-09-14,81253.01,In Progress
+979,3,Engine Service,2025-04-12,82294.04,In Progress
+980,6,Engine Service,2025-06-11,65103.23,Completed
+981,9,Engine Service,2024-12-22,60252.96,Completed
+982,15,Hull Inspection,2024-11-04,132138.48,Completed
+983,18,Navigation System Check,2025-05-15,19923.75,In Progress
+984,12,Hull Inspection,2025-08-05,19045.26,Completed
+985,1,Engine Service,2025-06-10,71654.13,In Progress
+986,6,Propeller Repair,2025-08-09,14343.16,Scheduled
+987,6,Hull Inspection,2025-03-27,33270.41,In Progress
+988,1,Engine Service,2024-08-21,36222.72,Scheduled
+989,2,Hull Inspection,2025-06-18,9335.38,In Progress
+990,18,Engine Service,2025-02-07,125715.47,Scheduled
+991,1,Engine Service,2025-04-24,130508.87,Scheduled
+992,13,Navigation System Check,2024-09-24,61189.78,In Progress
+993,8,Electrical Maintenance,2024-08-18,10198.94,Scheduled
+994,16,Hull Inspection,2025-11-26,134700.06,Completed
+995,2,Cooling System Service,2025-05-04,112733.75,Scheduled
+996,2,Cooling System Service,2026-01-30,108385.55,In Progress
+997,1,Electrical Maintenance,2026-07-01,111694.06,Completed
+998,12,Hull Inspection,2025-06-04,39941.74,Completed
+999,12,Engine Service,2024-12-08,21245.07,Scheduled
+1000,6,Electrical Maintenance,2025-02-24,24146.79,Completed
+1001,2,Propeller Repair,2024-12-05,127247.03,In Progress
+1002,9,Electrical Maintenance,2025-05-19,141062.4,Scheduled
+1003,8,Engine Service,2024-11-25,132380.47,Scheduled
+1004,3,Cooling System Service,2025-10-15,142403.42,Completed
+1005,7,Hull Inspection,2025-02-10,100341.34,Completed
+1006,19,Electrical Maintenance,2025-08-26,69253.86,Completed
+1007,19,Hull Inspection,2025-10-25,47545.38,Completed
+1008,16,Propeller Repair,2025-07-29,18537.7,Completed
+1009,11,Navigation System Check,2025-08-17,96606.1,Scheduled
+1010,14,Propeller Repair,2025-06-12,39634.65,In Progress
+1011,2,Hull Inspection,2024-10-03,120326.77,Completed
+1012,17,Propeller Repair,2025-12-22,74674.7,Completed
+1013,8,Navigation System Check,2024-08-18,19670.98,Scheduled
+1014,17,Engine Service,2025-11-25,106872.77,Completed
+1015,18,Propeller Repair,2025-01-20,19785.89,Completed
+1016,13,Electrical Maintenance,2024-10-05,57284.07,Completed
+1017,10,Electrical Maintenance,2024-12-28,80329.69,In Progress
+1018,4,Propeller Repair,2024-10-08,61742.65,Completed
+1019,1,Hull Inspection,2024-08-21,88744.08,In Progress
+1020,12,Propeller Repair,2026-06-06,79076.33,In Progress
+1021,10,Electrical Maintenance,2024-08-07,129750.46,Scheduled
+1022,6,Engine Service,2025-09-30,19163.68,Completed
+1023,20,Engine Service,2025-02-02,25364.47,Completed
+1024,1,Engine Service,2025-01-12,59418.83,Scheduled
+1025,4,Navigation System Check,2024-08-31,80733.76,In Progress
+1026,1,Electrical Maintenance,2025-08-28,112898.77,In Progress
+1027,4,Electrical Maintenance,2024-09-27,116017.36,Completed
+1028,15,Propeller Repair,2025-02-09,22397.73,In Progress
+1029,19,Hull Inspection,2025-01-02,61533.02,Scheduled
+1030,16,Cooling System Service,2026-05-27,56376.33,Completed
+1031,9,Electrical Maintenance,2025-11-04,18650.85,Scheduled
+1032,6,Cooling System Service,2026-01-05,26078.24,In Progress
+1033,17,Cooling System Service,2026-01-17,142157.5,Completed
+1034,20,Cooling System Service,2025-05-21,67535.99,Scheduled
+1035,18,Cooling System Service,2025-05-11,131207.18,In Progress
+1036,16,Hull Inspection,2025-05-12,6472.91,Completed
+1037,9,Navigation System Check,2024-09-27,146966.54,Completed
+1038,1,Hull Inspection,2024-12-28,60600.77,In Progress
+1039,11,Hull Inspection,2026-02-01,46224.27,Scheduled
+1040,10,Engine Service,2026-04-12,41615.6,Completed
+1041,16,Engine Service,2026-05-25,104503.06,In Progress
+1042,15,Propeller Repair,2025-12-30,53881.79,Completed
+1043,10,Propeller Repair,2025-02-04,89167.88,Scheduled
+1044,1,Navigation System Check,2025-07-30,144336.61,Completed
+1045,5,Cooling System Service,2024-12-17,94495.75,Completed
+1046,14,Cooling System Service,2024-11-20,89496.75,Scheduled
+1047,16,Hull Inspection,2026-03-13,146212.9,Scheduled
+1048,9,Hull Inspection,2024-12-16,122660.32,In Progress
+1049,5,Navigation System Check,2025-04-07,41859.9,Scheduled
+1050,3,Engine Service,2025-11-17,143320.56,In Progress
+1051,1,Navigation System Check,2025-02-19,80502.64,Completed
+1052,9,Propeller Repair,2026-01-10,13219.55,In Progress
+1053,4,Propeller Repair,2025-10-17,107916.03,In Progress
+1054,10,Electrical Maintenance,2025-02-19,10974.71,Completed
+1055,14,Engine Service,2026-02-01,68755.09,Completed
+1056,16,Engine Service,2024-07-13,118731.08,Completed
+1057,6,Hull Inspection,2024-09-22,57635.78,Scheduled
+1058,11,Hull Inspection,2024-12-01,100807.59,Completed
+1059,7,Propeller Repair,2025-08-05,112735.39,Scheduled
+1060,14,Hull Inspection,2026-06-16,149123.5,In Progress
+1061,1,Navigation System Check,2026-01-06,55232.07,Completed
+1062,16,Propeller Repair,2025-11-06,43556.0,Completed
+1063,4,Electrical Maintenance,2025-07-16,40862.0,Scheduled
+1064,20,Engine Service,2026-02-05,55894.32,In Progress
+1065,9,Navigation System Check,2025-03-05,28884.87,Completed
+1066,15,Hull Inspection,2026-05-04,93966.9,Completed
+1067,20,Cooling System Service,2026-06-15,63884.98,In Progress
+1068,4,Engine Service,2025-12-27,115321.86,In Progress
+1069,6,Navigation System Check,2025-01-12,66376.3,In Progress
+1070,12,Electrical Maintenance,2024-11-20,143072.37,Completed
+1071,2,Electrical Maintenance,2025-03-12,46309.29,Scheduled
+1072,14,Electrical Maintenance,2025-12-22,59523.44,Scheduled
+1073,18,Propeller Repair,2024-09-02,60450.1,Scheduled
+1074,2,Navigation System Check,2024-11-17,42915.09,Scheduled
+1075,2,Cooling System Service,2024-12-03,103672.53,In Progress
+1076,10,Hull Inspection,2025-03-25,120172.69,In Progress
+1077,19,Navigation System Check,2026-06-09,27510.2,Scheduled
+1078,1,Navigation System Check,2025-06-29,88947.96,Completed
+1079,17,Electrical Maintenance,2024-10-29,22371.87,Completed
+1080,17,Propeller Repair,2024-07-20,96153.24,Completed
+1081,9,Hull Inspection,2025-12-10,81663.34,Completed
+1082,11,Cooling System Service,2025-07-14,53366.64,Completed
+1083,8,Hull Inspection,2025-06-08,141130.49,In Progress
+1084,18,Electrical Maintenance,2025-03-27,53915.39,In Progress
+1085,4,Navigation System Check,2024-07-27,115570.23,Completed
+1086,19,Navigation System Check,2024-11-25,10121.89,Scheduled
+1087,6,Navigation System Check,2025-01-31,129156.21,In Progress
+1088,2,Propeller Repair,2026-05-26,33240.45,Scheduled
+1089,16,Hull Inspection,2024-09-08,133986.15,In Progress
+1090,18,Hull Inspection,2024-11-20,122719.04,Completed
+1091,18,Navigation System Check,2025-12-20,46978.83,Completed
+1092,14,Cooling System Service,2026-02-21,73839.67,Scheduled
+1093,19,Hull Inspection,2026-05-04,105927.64,Completed
+1094,19,Cooling System Service,2024-07-18,22837.77,Completed
+1095,11,Engine Service,2025-10-15,127466.78,Completed
+1096,19,Electrical Maintenance,2025-04-10,10075.55,Scheduled
+1097,16,Propeller Repair,2025-07-14,145875.66,Scheduled
+1098,12,Cooling System Service,2025-10-06,45215.25,Scheduled
+1099,19,Engine Service,2024-07-11,133995.97,Completed
+1100,17,Electrical Maintenance,2025-07-25,120779.81,Scheduled
+1101,7,Navigation System Check,2026-05-20,98309.87,Completed
+1102,4,Cooling System Service,2025-01-19,139233.96,Scheduled
+1103,12,Electrical Maintenance,2025-07-13,76824.16,In Progress
+1104,11,Navigation System Check,2024-10-03,137630.96,In Progress
+1105,6,Navigation System Check,2024-08-15,59684.32,In Progress
+1106,14,Hull Inspection,2026-04-08,28789.41,Scheduled
+1107,7,Hull Inspection,2024-07-24,144677.02,Completed
+1108,16,Engine Service,2025-09-24,32645.0,In Progress
+1109,20,Engine Service,2025-12-21,87791.39,Completed
+1110,11,Electrical Maintenance,2025-02-21,63797.46,Scheduled
+1111,4,Propeller Repair,2026-04-20,14119.24,Completed
+1112,10,Hull Inspection,2025-01-04,8053.3,Scheduled
+1113,13,Navigation System Check,2025-08-22,99522.21,Completed
+1114,5,Navigation System Check,2025-08-05,118124.98,Scheduled
+1115,13,Cooling System Service,2024-11-17,84359.9,In Progress
+1116,14,Engine Service,2026-02-17,140228.07,In Progress
+1117,3,Navigation System Check,2024-11-01,19974.78,Completed
+1118,6,Cooling System Service,2026-03-05,43863.79,Completed
+1119,14,Cooling System Service,2024-09-21,39845.68,Scheduled
+1120,7,Electrical Maintenance,2024-09-26,41160.64,Completed
+1121,3,Hull Inspection,2025-03-04,145648.3,In Progress
+1122,9,Hull Inspection,2026-03-27,46650.2,Completed
+1123,12,Cooling System Service,2026-02-02,74824.23,Completed
+1124,14,Cooling System Service,2025-03-28,86422.97,Scheduled
+1125,4,Engine Service,2025-06-27,20754.67,Scheduled
+1126,15,Electrical Maintenance,2025-07-27,139154.22,Completed
+1127,1,Electrical Maintenance,2026-02-01,34721.04,Scheduled
+1128,18,Electrical Maintenance,2025-04-09,133444.78,Completed
+1129,12,Propeller Repair,2025-09-07,22551.09,Scheduled
+1130,12,Electrical Maintenance,2025-01-26,131269.11,Scheduled
+1131,7,Engine Service,2025-12-08,99526.54,Scheduled
+1132,17,Navigation System Check,2025-07-23,52388.3,Completed
+1133,13,Electrical Maintenance,2025-01-23,38552.16,In Progress
+1134,1,Engine Service,2025-04-19,84088.43,In Progress
+1135,17,Navigation System Check,2025-07-02,43937.49,In Progress
+1136,7,Engine Service,2024-07-21,23063.44,In Progress
+1137,12,Electrical Maintenance,2026-04-14,78529.86,Completed
+1138,13,Propeller Repair,2025-04-10,135786.16,Completed
+1139,17,Navigation System Check,2025-03-01,145356.89,In Progress
+1140,9,Engine Service,2026-01-13,78697.03,In Progress
+1141,2,Cooling System Service,2025-03-27,23829.6,Scheduled
+1142,13,Cooling System Service,2026-06-03,31764.57,In Progress
+1143,6,Electrical Maintenance,2025-08-17,14512.29,Completed
+1144,9,Cooling System Service,2026-03-04,59742.32,In Progress
+1145,15,Hull Inspection,2025-12-08,115794.63,Scheduled
+1146,7,Engine Service,2026-05-07,42976.62,Completed
+1147,3,Navigation System Check,2026-05-13,17380.73,Scheduled
+1148,5,Hull Inspection,2026-06-11,90473.5,Completed
+1149,17,Cooling System Service,2026-04-27,149366.3,Scheduled
+1150,11,Engine Service,2025-10-16,99240.4,Completed
+1151,17,Cooling System Service,2025-07-22,38329.25,In Progress
+1152,4,Cooling System Service,2024-10-06,16731.61,Scheduled
+1153,16,Electrical Maintenance,2025-02-05,41985.4,Completed
+1154,16,Hull Inspection,2025-12-25,86325.37,Scheduled
+1155,18,Engine Service,2025-08-18,34502.4,Completed
+1156,16,Cooling System Service,2026-01-27,24066.52,In Progress
+1157,6,Cooling System Service,2025-11-19,75670.43,In Progress
+1158,18,Engine Service,2024-07-27,85948.54,Scheduled
+1159,12,Hull Inspection,2024-11-02,100578.53,Completed
+1160,12,Cooling System Service,2025-05-25,78058.7,Completed
+1161,2,Hull Inspection,2026-05-07,17814.04,Scheduled
+1162,16,Engine Service,2024-12-29,64172.91,In Progress
+1163,8,Hull Inspection,2025-12-05,78030.39,Completed
+1164,16,Navigation System Check,2024-10-29,70986.12,Completed
+1165,5,Navigation System Check,2025-04-14,76501.96,In Progress
+1166,1,Electrical Maintenance,2025-08-01,28180.31,In Progress
+1167,9,Navigation System Check,2024-08-04,78777.75,Completed
+1168,11,Cooling System Service,2025-01-16,9390.9,In Progress
+1169,3,Electrical Maintenance,2025-10-02,74711.95,Completed
+1170,6,Navigation System Check,2026-02-06,79055.65,Completed
+1171,15,Navigation System Check,2026-01-02,96886.99,In Progress
+1172,18,Propeller Repair,2025-06-10,136327.57,In Progress
+1173,8,Engine Service,2025-04-16,117678.63,Completed
+1174,6,Electrical Maintenance,2024-12-18,98705.96,In Progress
+1175,4,Propeller Repair,2026-02-09,66726.31,Scheduled
+1176,8,Navigation System Check,2024-09-18,50921.75,Scheduled
+1177,19,Navigation System Check,2024-12-08,110722.56,Completed
+1178,6,Engine Service,2026-06-26,68607.32,In Progress
+1179,10,Navigation System Check,2025-04-30,65076.97,In Progress
+1180,3,Propeller Repair,2025-11-19,67613.18,In Progress
+1181,6,Hull Inspection,2024-10-02,149042.83,In Progress
+1182,13,Electrical Maintenance,2025-02-08,85118.38,Completed
+1183,19,Propeller Repair,2026-05-23,60928.82,Completed
+1184,3,Propeller Repair,2025-11-09,107044.35,Completed
+1185,5,Navigation System Check,2025-12-20,133669.53,Completed
+1186,9,Propeller Repair,2025-09-07,68440.87,Completed
+1187,2,Navigation System Check,2026-06-09,34224.18,Scheduled
+1188,5,Propeller Repair,2026-06-19,84532.35,Scheduled
+1189,17,Propeller Repair,2025-06-24,63390.69,Completed
+1190,15,Navigation System Check,2026-05-22,98748.35,In Progress
+1191,14,Cooling System Service,2025-08-24,15182.49,Completed
+1192,5,Electrical Maintenance,2024-11-23,71582.83,Scheduled
+1193,1,Cooling System Service,2025-02-02,65322.15,Completed
+1194,20,Cooling System Service,2026-06-18,104554.74,In Progress
+1195,3,Cooling System Service,2025-12-20,39825.93,In Progress
+1196,19,Navigation System Check,2025-04-07,12139.36,Scheduled
+1197,16,Propeller Repair,2026-05-31,15795.69,Scheduled
+1198,19,Navigation System Check,2025-03-25,41396.13,Completed
+1199,14,Electrical Maintenance,2025-05-10,140065.96,Completed
+1200,8,Electrical Maintenance,2025-10-11,112493.91,Scheduled

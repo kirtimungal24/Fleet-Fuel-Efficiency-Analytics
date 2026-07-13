@@ -1,0 +1,21 @@
+ship_id,ship_name,ship_class,capacity_tons,engine_type,build_year
+1,MV Ocean Star,Cruise,115305,Caterpillar,2011
+2,MV Atlantic Queen,Ro-Ro,160608,MAN B&W,2007
+3,MV Blue Horizon,Tanker,114478,MAN B&W,2014
+4,MV Neptune,Ro-Ro,152537,Caterpillar,2002
+5,MV Pacific Voyager,Ro-Ro,179503,Wartsila,2013
+6,MV Coral Spirit,Bulk Carrier,160523,Rolls Royce,2016
+7,MV Aurora,Tanker,32747,MAN B&W,2003
+8,MV Horizon,Tanker,153855,Rolls Royce,2017
+9,MV Sea Pearl,Tanker,95725,Wartsila,2007
+10,MV Triton,Ro-Ro,159981,Wartsila,2003
+11,MV Ocean Breeze,Cruise,114654,Wartsila,2001
+12,MV Nordic Wave,Tanker,149346,MAN B&W,2005
+13,MV Emerald,Ro-Ro,97435,Wartsila,2021
+14,MV Ocean Glory,Bulk Carrier,86886,MAN B&W,2009
+15,MV Infinity,Cruise,96803,Wartsila,2003
+16,MV Poseidon,Bulk Carrier,61551,Rolls Royce,2021
+17,MV Voyager,Cruise,146216,Rolls Royce,2017
+18,MV Liberty,Ro-Ro,41394,Caterpillar,2011
+19,MV Odyssey,Container,99092,Rolls Royce,2001
+20,MV Explorer,Cruise,33890,Caterpillar,2009

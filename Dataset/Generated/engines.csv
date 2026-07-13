@@ -1,0 +1,21 @@
+ship_id,engine_type,engine_efficiency_percent,running_hours,horsepower
+1,Wartsila,75.76,19957,72013
+2,MAN B&W,96.65,61611,47052
+3,MAN B&W,86.61,54116,21941
+4,Caterpillar,80.84,17702,47180
+5,Wartsila,79.55,21672,61798
+6,MAN B&W,87.29,21907,72168
+7,Rolls Royce,81.71,68595,21485
+8,Wartsila,80.99,23858,27644
+9,MAN B&W,95.91,29554,85632
+10,Caterpillar,97.92,19716,34463
+11,Caterpillar,81.62,73018,51584
+12,Rolls Royce,88.06,21176,67117
+13,Rolls Royce,80.91,68026,31349
+14,Caterpillar,88.92,20535,22816
+15,Rolls Royce,93.6,15806,85550
+16,Rolls Royce,95.3,30445,69814
+17,Caterpillar,76.43,41029,24964
+18,Wartsila,84.85,79805,42883
+19,Wartsila,82.46,77384,84809
+20,Wartsila,78.47,75531,64156
